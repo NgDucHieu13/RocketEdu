@@ -9,8 +9,8 @@
 <link rel="icon" href="assets/mark.svg?v=4">
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/inter-vi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
-<script defer src="app.js?v=6"></script>
+<link rel="stylesheet" href="style.css?v=7">
+<script defer src="app.js?v=7"></script>
 </head>
 <body id="trang-chu" class="detail" data-id="2">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 3-3Z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4ZM8 11h.3M12 11h.3M16 11h.3"/></symbol></svg>
@@ -28,7 +28,7 @@
   <div class="intro-actions"><a class="primary" href="#noi-dung">Xem lộ trình</a><button data-enroll>Đăng ký học</button></div></div>
   <div class="picture"><div class="pic ai"></div></div>
  </section>
- <section class="training" id="noi-dung"><div class="wrap">
+ <section data-surface="soft" class="training" id="noi-dung"><div class="wrap">
   <p class="label">Chương trình Trí tuệ nhân tạo</p><div class="course-head"><h2>Lộ trình gợi ý</h2>
   <div class="paths" role="group" aria-label="Lộ trình theo người học"><button data-group="hoc-sinh" aria-pressed="true">Học sinh</button><button data-group="sinh-vien" aria-pressed="false">Sinh viên</button><button data-group="nguoi-di-lam" aria-pressed="false">Người đi làm</button></div></div>
   <div class="plan" data-plan="hoc-sinh" >
@@ -43,7 +43,7 @@
  </div></section>
  <section class="wrap insight"><figure><img loading="lazy" src="assets/reception.webp" alt="Khu vực trao đổi và tư vấn tại trung tâm"><figcaption>Khu vực trao đổi và tư vấn tại trung tâm</figcaption></figure>
  <div><h2>Máy tính biết mình sai bằng cách nào?</h2><p>Chuỗi AI Foundations của RocketEdu đi từ câu hỏi “AI là gì?” đến cách mô hình học từ dữ liệu. Một ví dụ xuyên suốt là dự đoán giá nhà dựa trên diện tích. Khi so sánh dự đoán với giá thực tế, ta có thể đo mức chênh lệch bằng một hàm mất mát.</p><p>Sau khi đo sai số, mô hình cần điều chỉnh các tham số để cải thiện dự đoán. Bài tiếp theo của chuỗi giải thích vì sao biết kết quả sai vẫn chưa đủ để biết phải thay đổi điều gì.</p><a class="source-link" href="https://www.facebook.com/RocketEDU.Vietnam/posts/pfbid02VzrEgR1Fo1YgtgAMet1zPm1Xe1FPeUAjA7W8G7VGWao8gPspVkvTDDG1pM5qt84ol" rel="noopener" target="_blank">AI Foundations #05 · Đo sai số</a><br><a class="source-link" href="https://www.facebook.com/RocketEDU.Vietnam/posts/pfbid02VQffJDQu41rBUDydD8XY3AawEwxSUHVApXYwZLsjcnFDycbzyFZS5zABcweqY5wyl" rel="noopener" target="_blank">AI Foundations #06 · Điều chỉnh mô hình</a></div></section>
- <section class="wrap lab">
+ <section class="wrap lab" data-surface="dark">
  <div><p class="label">Thực hành tương tác</p><h2>Đo sai số của một dự đoán</h2><p>Một căn nhà có giá thực tế 3 tỷ đồng. Thay đổi mức dự đoán để xem sai số tuyệt đối thay đổi thế nào.</p></div>
  <div class="demo">
  
@@ -52,7 +52,7 @@
  </div></section>
  <section id="hoi-dap" class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton">Tư vấn về Trí tuệ nhân tạo</button></div>
  <div><details><summary>Học sử dụng AI và học máy khác nhau thế nào?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Sử dụng AI tập trung vào cách đưa yêu cầu và đánh giá kết quả của công cụ có sẵn. Học máy đi sâu hơn vào dữ liệu, cách huấn luyện và kiểm tra mô hình.</p></details><details><summary>Có bắt buộc biết Python không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Bạn có thể tìm hiểu khái niệm hoặc sử dụng công cụ AI trước. Khi muốn trực tiếp xử lý dữ liệu và huấn luyện mô hình, Python sẽ hữu ích.</p></details><details><summary>Làm sao kiểm tra bản tóm tắt do AI tạo?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>So sánh từng tên riêng, con số, thời hạn và kết luận với tài liệu gốc. Đánh dấu thông tin chưa có căn cứ trước khi chia sẻ.</p></details></div></section>
- <section class="wrap enrollment" id="dang-ky">
+ <section data-surface="dark" class="wrap enrollment" id="dang-ky">
  <div class="poster"><img src="assets/discover.webp?v=a6ea0a48" data-fallback="assets/ocean-park-2.jpg" alt="Khám phá RocketEdu – Rocket English, Rocket Robotics và Rocket Lập trình tại Ocean Park 2" fetchpriority="low" decoding="async"></div>
  <div class="enroll-copy">
  <p class="label">RocketEdu · Ocean Park 2</p>
@@ -86,7 +86,7 @@
  </div>
 </dialog>
 </main>
-<footer id="lien-he"><div class="wrap">
+<footer data-surface="dark" id="lien-he"><div class="wrap">
  
  <div class="foot">
  <div><a href="../index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>

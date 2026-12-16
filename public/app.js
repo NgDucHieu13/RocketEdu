@@ -24,8 +24,17 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Escape' && $('#links').classList.contains('visible')){menu(false);toggle.focus()}
 });
 const nav=all('nav a');
+const header=$('header');
+const surfaces=all('[data-surface]');
 function syncHeader(){
-  $('header').classList.toggle('scrolled', window.scrollY>45);
+  const center=header.offsetHeight/2;
+  const surface=surfaces.find(section=>{
+    const rect=section.getBoundingClientRect();
+    return rect.top<=center && rect.bottom>center;
+  });
+  const tone=surface?.dataset.surface || 'light';
+  if(header.dataset.tone!==tone)header.dataset.tone=tone;
+  header.classList.toggle('scrolled', window.scrollY>45);
   if(document.body.classList.contains('detail'))return;
   const end=window.scrollY+innerHeight>=document.documentElement.scrollHeight-3;
   const current=end?nav.at(-1):nav.filter(a=>$(a.hash).getBoundingClientRect().top<=100).at(-1);
@@ -33,6 +42,8 @@ function syncHeader(){
 }
 window.addEventListener('scroll',syncHeader,{passive:true});
 window.addEventListener('resize',syncHeader);
+window.addEventListener('pageshow',syncHeader);
+if('ResizeObserver' in window)new ResizeObserver(syncHeader).observe(document.body);
 syncHeader();
 
 const pages=["public/tieng-anh-ielts","public/lap-trinh","public/tri-tue-nhan-tao","public/robotics"];

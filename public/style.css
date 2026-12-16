@@ -15,8 +15,17 @@ h1,h2,h3,h4{font-weight:570;line-height:1.18;letter-spacing:-.045em}
 h2{font-size:clamp(2rem,3.05vw,3rem)}
 h3{font-size:clamp(1.25rem,1.65vw,1.6rem)}
 p,li{color:#52605b}
-header{position:fixed;left:0;top:0;width:100%;color:white;z-index:10;transition:background-color .2s,color .2s}
-header.scrolled,header.expanded{color:var(--ink);background:#fafbf9fa;box-shadow:0 1px 0 #10251b17}
+header{
+ position:fixed;left:0;top:0;width:100%;z-index:10;
+ --glass:#f8fcf9b3;--solid:#fafbf9fa;
+ --glass-shadow:inset 0 1px 1px #fff,inset 0 -1px 1px #ffffffa6,0 0 0 1px #0b473710,0 6px 26px #062c2114;
+ background:var(--solid);color:var(--ink);transition:background-color .25s,color .25s;
+}
+header:is([data-tone="hero"],[data-tone="dark"]):not(.expanded){
+ --glass:#06261d99;--solid:#092720ef;color:white;
+ --glass-shadow:inset 0 1px 0 #ffffff59,inset 0 -1px 0 #ffffff26,0 6px 26px #001b1614;
+}
+header[data-tone="hero"]:not(.scrolled):not(.expanded){--glass:#07251e4d}
 .bar,.brand,nav,.primary,.outline,.secondary,.controls,.controls button,.sliders,.tracks,.course-head,.filters,.paths,.catalog button,.textbutton,summary,.foot-top,.close{display:flex;align-items:center}
 .bar,.course-head,.sliders,summary,.foot-top{justify-content:space-between}
 .bar{height:var(--bar)}
@@ -28,10 +37,18 @@ nav a[aria-current]:after{content:"";position:absolute;bottom:4px;left:0;width:1
 .primary,.secondary,.outline{justify-content:center;gap:10px;border-radius:100px;font-weight:590;min-height:52px;padding:12px 25px;width:fit-content}
 .primary{background:var(--mint);color:#08291f}
 .primary:hover{background:#93f8d5}
-.outline{color:white;border:1px solid #ffffff96;min-height:43px;font-size:.94rem;padding:9px 19px;background:#08231f27;backdrop-filter:blur(12px)}
-.outline:hover{background:white;color:var(--ink)}
-header:is(.expanded,.scrolled) .outline{background:#11251f;border-color:transparent}
-header:is(.expanded,.scrolled) .outline:hover{background:var(--accent);color:white}
+.outline{border:1px solid;min-height:43px;font-size:.94rem;padding:9px 19px}
+/* The contact button follows the surface under the navigation bar. */
+header .outline{
+ color:#073e30;background:#6deac24d;border-color:#07835d4a;
+ -webkit-backdrop-filter:blur(10px) saturate(135%);backdrop-filter:blur(10px) saturate(135%);
+}
+header[data-tone="soft"]:not(.expanded) .outline{background:#034e3bcb;color:white;border-color:#ffffff73}
+header:is([data-tone="dark"],[data-tone="hero"]):not(.expanded) .outline{background:#86ffd6d6;color:#062e24;border-color:#ffffff94}
+header[data-tone="hero"]:not(.scrolled):not(.expanded) .outline{background:#ffffff13;color:white;border-color:#ffffff91}
+@media(hover:hover){
+ header[data-tone] .bar .outline:hover{background:#a7ffdf;color:#062e24;border-color:#d7ffec}
+}
 #toggle{display:none}
 .hero{position:relative;color:#fff;isolation:isolate;background:#0b1714;overflow:hidden;--height:clamp(540px,45.5vw,800px)}
 .front{min-height:var(--height);display:flex;align-items:center;position:relative;padding-block:110px 90px}
@@ -193,7 +210,7 @@ dialog .primary{margin-top:24px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 .brand img{width:51px;height:36px}
-header:not(.scrolled):not(.expanded) .brand img,footer .brand img{filter:brightness(1.32)}
+header:is([data-tone="hero"],[data-tone="dark"]):not(.expanded) .brand img,footer .brand img{filter:brightness(1.32)}
 .tracks button{position:relative}
 .tracks button span{content:"";position:absolute;height:3px;background:var(--mint);width:100%;transform:scaleX(0);transform-origin:left center;top:calc(50% - 1.5px)}
 .tracks button[aria-pressed=true]:before{background:#ffffff66}
@@ -205,7 +222,7 @@ header:not(.scrolled):not(.expanded) .brand img,footer .brand img{filter:brightn
  :root:focus-within{scroll-behavior:smooth}
  .backdrop img,.backdrop .pic{transform:scale(1);transition:transform 7.8s linear}
  .backdrop.active img,.backdrop.active .pic{transform:scale(1.045)}
- .primary,.outline,.controls button,.course-link,.brand{transition:background .25s,transform .3s,color .25s}
+ .primary,.outline,.controls button,.course-link,.brand{transition:background-color .28s,border-color .28s,transform .3s,color .25s}
  .primary:hover,.outline:hover{transform:translateY(-2px)}
  dialog[open]{animation:appear .3s ease}
  details[open] p{animation:appear .32s ease}
@@ -252,9 +269,6 @@ select{appearance:none;padding-right:36px;background:white url("data:image/svg+x
 textarea{background:#f0f5f3;resize:vertical;font-size:.9rem}
 .hint{font-size:.885rem;color:#50625c;margin-top:12px}
 
-.detail header{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 #132c2215}
-.detail header .brand img{filter:none!important}
-.detail header .outline{background:#122b24;color:white}
 .detail main{padding-top:var(--bar)}
 .course-intro,.insight,.training{padding-block:clamp(52px,6vw,98px)}
 .course-intro .picture{aspect-ratio:1.59;border-radius:20px}
@@ -376,17 +390,13 @@ textarea{background:#f0f5f3;resize:vertical;font-size:.9rem}
 
 /* Frosted navigation and liquid highlights */
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
- header,header.scrolled,header.expanded,.detail header{background:transparent;box-shadow:none}
+ header{background:transparent}
  header::before{
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(115deg,#ffffff12,transparent 48%,#c4ffeb10),#07251e61;
-  -webkit-backdrop-filter:blur(20px) saturate(145%);backdrop-filter:blur(20px) saturate(145%);
-  box-shadow:inset 0 1px 0 #ffffff59,inset 0 -1px 0 #ffffff26,0 6px 26px #001b1614;
+  background:linear-gradient(115deg,#ffffff0d,transparent 48%,#c4ffeb0a),var(--glass);
+  -webkit-backdrop-filter:blur(17px) saturate(140%);backdrop-filter:blur(17px) saturate(140%);
+  box-shadow:var(--glass-shadow);
   transition:background-color .32s,box-shadow .32s;
- }
- header.scrolled::before,header.expanded::before,.detail header::before{
-  background-color:#f8fcf9da;
-  box-shadow:inset 0 1px 1px #fff,inset 0 -1px 1px #ffffffa6,0 0 0 1px #0b473710,0 6px 26px #062c2114;
  }
  @media(min-width:961px){
   header::before{inset:8px max(2.2%,calc((100% - 1412px)/2)) 8px;border-radius:60px}

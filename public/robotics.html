@@ -9,8 +9,8 @@
 <link rel="icon" href="assets/mark.svg?v=4">
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/inter-vi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
-<script defer src="app.js?v=6"></script>
+<link rel="stylesheet" href="style.css?v=7">
+<script defer src="app.js?v=7"></script>
 </head>
 <body id="trang-chu" class="detail" data-id="3">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 3-3Z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4ZM8 11h.3M12 11h.3M16 11h.3"/></symbol></svg>
@@ -28,7 +28,7 @@
   <div class="intro-actions"><a class="primary" href="#noi-dung">Xem lộ trình</a><button data-enroll>Đăng ký học</button></div></div>
   <div class="picture"><div class="pic robotics"></div></div>
  </section>
- <section class="training" id="noi-dung"><div class="wrap">
+ <section data-surface="soft" class="training" id="noi-dung"><div class="wrap">
   <p class="label">Chương trình Robotics</p><div class="course-head"><h2>Lộ trình gợi ý</h2>
   </div>
   <div class="plan" data-plan="hoc-sinh" >
@@ -37,7 +37,7 @@
  </div></section>
  <section class="wrap insight"><figure><img loading="lazy" src="assets/classroom.jpg" alt="Phòng học tại cơ sở Ocean Park 2"><figcaption>Phòng học tại cơ sở Ocean Park 2</figcaption></figure>
  <div><h2>Khi một dòng lệnh làm bánh xe quay</h2><p>Một mô hình robot di chuyển được cần có khung, bánh xe, động cơ và bộ điều khiển. Học sinh có thể thử thay đổi tốc độ của từng bánh xe để tìm ra cách cho robot đi thẳng hoặc rẽ.</p><p>Khi gắn cảm biến khoảng cách, robot có thêm thông tin để quyết định lúc nào nên dừng. Học sinh dự đoán kết quả, thực hiện thử nghiệm và điều chỉnh từng thông số để tìm nguyên nhân khi robot phản ứng khác dự kiến.</p></div></section>
- <section class="wrap lab">
+ <section class="wrap lab" data-surface="dark">
  <div><p class="label">Thực hành tương tác</p><h2>Robot dừng hay tiếp tục đi?</h2><p>Một robot mô phỏng được lập trình dừng khi khoảng cách đến vật cản nhỏ hơn 10 cm. Thay đổi giá trị cảm biến để kiểm tra quy tắc này.</p></div>
  <div class="demo">
  
@@ -46,7 +46,7 @@
  </div></section>
  <section id="hoi-dap" class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton">Tư vấn về Robotics</button></div>
  <div><details><summary>Chưa biết lập trình có thể bắt đầu ở đâu?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy bắt đầu từ một thao tác như bật động cơ, di chuyển hoặc dừng lại. Sau đó ghép các thao tác thành chuỗi lệnh rồi thêm điều kiện.</p></details><details><summary>Robotics và lập trình khác nhau thế nào?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Lập trình tập trung vào logic của phần mềm. Với Robotics, học sinh còn quan sát tác động của bánh xe, cảm biến và bề mặt di chuyển tới kết quả.</p></details><details><summary>Gia đình có cần mua bộ robot trước không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy trao đổi với trung tâm về bộ thiết bị dùng trong lớp, chi phí và yêu cầu thực hành ở nhà trước khi quyết định mua.</p></details></div></section>
- <section class="wrap enrollment" id="dang-ky">
+ <section data-surface="dark" class="wrap enrollment" id="dang-ky">
  <div class="poster"><img src="assets/discover.webp?v=a6ea0a48" data-fallback="assets/ocean-park-2.jpg" alt="Khám phá RocketEdu – Rocket English, Rocket Robotics và Rocket Lập trình tại Ocean Park 2" fetchpriority="low" decoding="async"></div>
  <div class="enroll-copy">
  <p class="label">RocketEdu · Ocean Park 2</p>
@@ -80,7 +80,7 @@
  </div>
 </dialog>
 </main>
-<footer id="lien-he"><div class="wrap">
+<footer data-surface="dark" id="lien-he"><div class="wrap">
  
  <div class="foot">
  <div><a href="../index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>

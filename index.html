@@ -9,12 +9,12 @@
 <link rel="icon" href="public/assets/mark.svg?v=4">
 <link rel="preload" href="public/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="public/assets/inter-vi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="public/style.css?v=6">
-<script defer src="public/app.js?v=6"></script>
+<link rel="stylesheet" href="public/style.css?v=7">
+<script defer src="public/app.js?v=7"></script>
 </head>
 <body id="trang-chu">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 3-3Z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4ZM8 11h.3M12 11h.3M16 11h.3"/></symbol></svg>
-<header><div class="wrap bar">
+<header data-tone="hero"><div class="wrap bar">
  <a href="#trang-chu" class="brand" aria-label="RocketEdu – Trang chủ"><img src="public/assets/mark.svg?v=4" alt="" width="49" height="35">RocketEdu</a>
  <nav id="links" aria-label="Điều hướng">
  <a href="#trang-chu" aria-current="location">Trang chủ</a><a href="#khoa-hoc">Khóa học</a><a href="#gioi-thieu">Về RocketEdu</a><a href="#hoi-dap">Hỏi đáp</a><a href="#lien-he">Liên hệ</a>
@@ -23,7 +23,7 @@
  <button id="toggle" aria-controls="links" aria-label="Menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
 </div></header>
 <main>
-<section class="hero" aria-label="Giới thiệu chương trình">
+<section data-surface="hero" class="hero" aria-label="Giới thiệu chương trình">
  <div class="backdrop active"><img src="public/assets/team.webp" fetchpriority="high" alt=""></div>
  <div class="backdrop"><div class="pic english"></div></div>
  <div class="backdrop"><div class="pic technology"></div></div>
@@ -49,7 +49,7 @@
  </div>
  <div class="catalog" aria-live="polite"></div>
 </section>
-<section id="gioi-thieu">
+<section id="gioi-thieu" data-surface="soft">
  <div class="wrap">
  <div class="about-lead">
   <div>
@@ -92,7 +92,7 @@
 <details><summary>Làm thế nào để biết lịch khai giảng và học phí?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Gửi cho RocketEdu tên môn, trình độ hiện tại và khung giờ bạn có thể học. Trung tâm sẽ tư vấn lớp phù hợp và thông tin học phí theo từng chương trình.</p></details>
  </div>
 </section>
-<section class="wrap enrollment" id="dang-ky">
+<section data-surface="dark" class="wrap enrollment" id="dang-ky">
  <div class="poster"><img src="public/assets/discover.webp?v=a6ea0a48" data-fallback="public/assets/ocean-park-2.jpg" alt="Khám phá RocketEdu – Rocket English, Rocket Robotics và Rocket Lập trình tại Ocean Park 2" fetchpriority="low" decoding="async"></div>
  <div class="enroll-copy">
  <p class="label">RocketEdu · Ocean Park 2</p>
@@ -126,7 +126,7 @@
  </div>
 </dialog>
 </main>
-<footer id="lien-he"><div class="wrap">
+<footer data-surface="dark" id="lien-he"><div class="wrap">
  
  <div class="foot">
  <div><a href="#trang-chu" class="brand" aria-label="RocketEdu – Trang chủ"><img src="public/assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>
