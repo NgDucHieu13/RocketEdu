@@ -1,5 +1,16 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => Array.from(document.querySelectorAll(selector));
+const poster = $('.poster img[data-fallback]');
+if (poster) {
+  function usePosterFallback() {
+    poster.removeEventListener('error', usePosterFallback);
+    poster.src = poster.dataset.fallback;
+  }
+  // The WebP request may have failed before this deferred script ran.
+  if (poster.complete && !poster.naturalWidth) usePosterFallback();
+  else if (!poster.complete) poster.addEventListener('error', usePosterFallback);
+}
+
 const toggle = $('#toggle');
 function menu(open) {
   toggle.setAttribute('aria-expanded', open);
