@@ -437,3 +437,34 @@ if(!motion.matches && 'IntersectionObserver' in window){
   observer.observe(el);
  });
 }
+
+// Keep the glass indicator aligned when the fonts load or the tabs wrap.
+all('.filters,.paths').forEach(group=>{
+ function alignTab(animate){
+  const tab=group.querySelector('button[aria-pressed="true"]');
+  if(!tab || !tab.offsetWidth)return;
+  group.classList.toggle('moving',animate);
+  group.style.setProperty('--tab-x',tab.offsetLeft+'px');
+  group.style.setProperty('--tab-y',tab.offsetTop+'px');
+  group.style.setProperty('--tab-w',tab.offsetWidth+'px');
+  group.style.setProperty('--tab-h',tab.offsetHeight+'px');
+  group.classList.add('glass-tabs');
+ }
+ alignTab(false);
+ new MutationObserver(()=>alignTab(true)).observe(group,{subtree:true,attributes:true,attributeFilter:['aria-pressed']});
+ if('ResizeObserver' in window){
+  const resize=new ResizeObserver(()=>alignTab(false));
+  resize.observe(group);
+  group.querySelectorAll('button').forEach(tab=>resize.observe(tab));
+ }else window.addEventListener('resize',()=>alignTab(false));
+});
+
+const hoverLight=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+document.addEventListener('pointermove',event=>{
+ if(!hoverLight.matches || event.pointerType==='touch')return;
+ const button=event.target.closest('.primary,.outline,.controls button');
+ if(!button)return;
+ const bounds=button.getBoundingClientRect();
+ button.style.setProperty('--glint-x',(event.clientX-bounds.left)+'px');
+ button.style.setProperty('--glint-y',(event.clientY-bounds.top)+'px');
+},{passive:true});
