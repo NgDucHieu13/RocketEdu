@@ -1,0 +1,10 @@
+{
+  "name": "rocketedu",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "start": "node preview.mjs"
+  }
+}

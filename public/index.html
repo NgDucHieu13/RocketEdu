@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RocketEdu | Ngoại ngữ và công nghệ tại Ocean Park 2</title>
+<meta name="description" content="Khám phá tiếng Anh, IELTS, lập trình, trí tuệ nhân tạo và Robotics tại RocketEdu Ocean Park 2. Chọn hướng học cho học sinh, sinh viên và người đi làm.">
+<meta name="theme-color" content="#0b1714">
+<link rel="icon" href="assets/mark.svg?v=4">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/inter-vi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
+<script defer src="app.js?v=4"></script>
+</head>
+<body id="trang-chu">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 3-3Z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4ZM8 11h.3M12 11h.3M16 11h.3"/></symbol></svg>
+<header><div class="wrap bar">
+ <a href="#trang-chu" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="49" height="35">RocketEdu</a>
+ <nav id="links" aria-label="Điều hướng">
+ <a href="#trang-chu" aria-current="location">Trang chủ</a><a href="#khoa-hoc">Khóa học</a><a href="#gioi-thieu">Về RocketEdu</a><a href="#hoi-dap">Hỏi đáp</a><a href="#lien-he">Liên hệ</a>
+ </nav>
+ <button class="outline" data-contact><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Nhận tư vấn</button>
+ <button id="toggle" aria-controls="links" aria-label="Menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+</div></header>
+<main>
+<section class="hero" aria-label="Giới thiệu chương trình">
+ <div class="backdrop active"><img src="assets/team.webp" fetchpriority="high" alt=""></div>
+ <div class="backdrop"><div class="pic english"></div></div>
+ <div class="backdrop"><div class="pic technology"></div></div>
+ <div class="wrap front">
+  <div class="banner">
+   <h1 aria-live="off">Vững ngoại ngữ.<br><span>Giỏi công nghệ.</span></h1>
+   <a href="#khoa-hoc" class="primary">Khám phá khóa học</a>
+  </div>
+  <div class="sliders">
+   <div class="tracks" role="group" aria-label="Chọn ảnh bìa">
+   <button data-slide="0" aria-label="Tổng quan" aria-pressed="true"></button><button data-slide="1" aria-label="Tiếng Anh" aria-pressed="false"></button><button data-slide="2" aria-label="Công nghệ" aria-pressed="false"></button>
+   </div>
+   <div class="controls"><button id="playback" aria-label="Tạm dừng chuyển ảnh"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button><button aria-label="Ảnh trước"><svg class="i" aria-hidden="true"><use href="#prev"/></svg></button><button aria-label="Ảnh tiếp theo"><svg class="i" aria-hidden="true"><use href="#next"/></svg></button></div>
+  </div>
+ </div>
+</section>
+<section class="wrap courses" id="khoa-hoc">
+ <div class="course-head">
+  <h2>Chương trình đào tạo</h2>
+  <div class="filters" role="group" aria-label="Lọc theo người học">
+   <button aria-pressed="true">Tất cả</button><button aria-pressed="false">Học sinh</button><button aria-pressed="false">Sinh viên</button><button aria-pressed="false">Người đi làm</button>
+  </div>
+ </div>
+ <div class="catalog" aria-live="polite"></div>
+</section>
+<section id="gioi-thieu">
+ <div class="wrap">
+ <div class="about-lead">
+  <div>
+   <p class="label">Về chúng tôi</p>
+   <h2>RocketEdu tại <br>Ocean Park 2</h2>
+   <p>RocketEdu là một trong những đơn vị tiên phong kết hợp đào tạo ngôn ngữ, lập trình, Robotics và trí tuệ nhân tạo. Tại cơ sở Ocean Park 2, học sinh, sinh viên và người đi làm có thể chọn hướng học phù hợp với mục tiêu của mình.</p>
+   <p>Với trẻ em, RocketEdu sử dụng giáo trình NGL Cengage cho chương trình tiếng Anh chuyên biệt theo chuẩn Anh ngữ bản địa. Qua tranh ảnh, câu chuyện và hội thoại, các em tập diễn đạt suy nghĩ bằng tiếng Anh và dùng những cấu trúc đã học trong giao tiếp hằng ngày.</p>
+   <p>Ở các lớp công nghệ, học viên khám phá cách một ý tưởng trở thành chương trình, một cảm biến giúp robot đổi hướng hay một mô hình AI học từ dữ liệu.</p>
+   <a class="source-link" target="_blank" rel="noopener" href="https://www.facebook.com/RocketEDU.Vietnam">Theo dõi RocketEdu trên Facebook</a>
+  </div>
+  <figure class="campus"><img src="assets/reception.webp" alt="Khu vực đón tiếp và trao đổi với học viên tại RocketEdu" loading="lazy"><figcaption>Sảnh đón học viên · San Hô 24–67</figcaption></figure>
+ </div>
+ <div class="gallery-title"><h3>Không gian và hoạt động lớp học</h3><a href="https://www.facebook.com/RocketEDU.Vietnam/photos" target="_blank" rel="noopener">Album Facebook</a></div>
+ <div class="photos">
+  <div class="spaces">
+  <button class="photo p0" aria-label="Phòng học nhóm tại Ocean Park 2"><img loading="lazy" src="assets/room.webp" alt="Phòng học nhóm tại Ocean Park 2"></button><button class="photo p1" aria-label="Lớp học với bảng và màn hình trình chiếu"><img loading="lazy" src="assets/classroom.jpg" alt="Lớp học với bảng và màn hình trình chiếu"></button><button class="photo p2" aria-label="Mặt tiền cơ sở San Hô 24–67"><img loading="lazy" src="assets/entrance.jpg" alt="Mặt tiền cơ sở San Hô 24–67"></button><button class="photo p3" aria-label="Buổi đánh giá năng lực tiếng Anh tại trung tâm"><img loading="lazy" src="assets/ielts.jpg" alt="Buổi đánh giá năng lực tiếng Anh tại trung tâm"></button>
+  </div>
+  <div class="moments"><button class="photo"><img src="assets/activity-2.png" width="206" height="206" alt="Giáo viên hướng dẫn cả lớp" loading="lazy"></button><button class="photo"><img src="assets/activity-1.png" width="206" height="206" alt="Tập thể lớp tại RocketEdu" loading="lazy"></button><button class="photo"><img src="assets/activity-0.png" width="206" height="206" alt="Học viên thực hành trên bảng" loading="lazy"></button><button class="photo"><img src="assets/activity-3.png" width="206" height="206" alt="Hướng dẫn học viên qua màn hình" loading="lazy"></button></div>
+ </div>
+ </div>
+</section>
+<section class="wrap readings">
+ <p class="label">Góc học tập</p><h2>Từ lớp học RocketEdu</h2>
+ <div class="reading-grid">
+  <div><h3>Tiếng Anh</h3><p>Khởi động bằng từ vựng theo chủ đề, sau đó tự đặt một câu gắn với trải nghiệm của bạn.</p><a class="source-link" href="https://www.facebook.com/RocketEDU.Vietnam/posts/pfbid0utHnQgULXG65wchbBuA2sRYHQrbAN89oJcitc2ouF4Mmhm6rbJxCAC5y9UQHnAfxl" rel="noopener" target="_blank">Từ vựng tiếng Anh mùa Giáng sinh</a></div>
+  <div><h3>IELTS</h3><p>Biết mình mạnh kỹ năng nào giúp học sinh chọn đúng phần cần luyện trước khi bước vào giai đoạn ôn thi.</p><a class="source-link" href="https://www.facebook.com/RocketEDU.Vietnam/posts/pfbid0guBEb5pWV2FFxDm1RxWdXvpUd726ADtqX6BxQjMj8jvGGRpAL5nbTDDTC14D72Kdl" rel="noopener" target="_blank">Đánh giá bốn kỹ năng với AI</a></div>
+  <div><h3>AI Foundations</h3><p>Khi máy dự đoán giá nhà, làm sao biết kết quả đã gần với giá thực tế và cần điều chỉnh ở đâu?</p><a class="source-link" href="https://www.facebook.com/RocketEDU.Vietnam/posts/pfbid02VzrEgR1Fo1YgtgAMet1zPm1Xe1FPeUAjA7W8G7VGWao8gPspVkvTDDG1pM5qt84ol" rel="noopener" target="_blank">Cách mô hình đo sai số</a></div>
+ </div>
+</section>
+<dialog id="lightbox" aria-label="Ảnh thực tế tại RocketEdu"><button class="close" aria-label="Đóng"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+ <img alt=""><div class="controls"><button aria-label="Ảnh trước trong album"><svg class="i" aria-hidden="true"><use href="#prev"/></svg></button><span aria-live="polite"></span><button aria-label="Ảnh sau trong album"><svg class="i" aria-hidden="true"><use href="#next"/></svg></button></div>
+</dialog>
+<section id="hoi-dap" class="wrap faq">
+ <div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton"><svg class="i" aria-hidden="true"><use href="#chat"/></svg> Trao đổi với RocketEdu</button></div>
+ <div>
+ <details><summary>Người đi làm nên bắt đầu từ đâu?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Chọn “Người đi làm” trong phần chương trình đào tạo. Nếu bạn thường dự họp với đối tác, hãy xem Tiếng Anh. Nếu bạn xử lý nhiều bảng tính, hãy xem Lập trình. Nếu bạn cần tổng hợp tài liệu, hãy xem Trí tuệ nhân tạo.</p></details>
+<details><summary>Chưa biết lập trình có thể tìm hiểu AI không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Có thể bắt đầu từ cách đặt yêu cầu, đối chiếu nguồn và nhận biết câu trả lời sai của AI. Nếu muốn tự xây dựng mô hình, bạn nên học thêm Python và cách tổ chức dữ liệu.</p></details>
+<details><summary>Nên chọn tiếng Anh giao tiếp hay IELTS?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Giao tiếp phù hợp khi bạn muốn nghe hiểu và trao đổi trong đời sống hoặc công việc. Nếu trường học hoặc công việc yêu cầu chứng chỉ, hãy trao đổi với trung tâm về điểm IELTS cần đạt và thời hạn của bạn.</p></details>
+<details><summary>Có thể học trực tuyến không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>RocketEdu có hình thức học trực tiếp và trực tuyến. Hãy hỏi trung tâm về hình thức áp dụng cho môn bạn chọn, đặc biệt với các nội dung cần bộ thiết bị Robotics.</p></details>
+<details><summary>Làm thế nào để biết lịch khai giảng và học phí?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Gửi cho RocketEdu tên môn, trình độ hiện tại và khung giờ bạn có thể học. Trung tâm sẽ tư vấn lớp phù hợp và thông tin học phí theo từng chương trình.</p></details>
+ </div>
+</section>
+<section class="wrap enrollment" id="dang-ky">
+ <div class="poster"><img src="assets/discover.webp" alt="Khám phá RocketEdu – Rocket English, Rocket Robotics và Rocket Lập trình tại Ocean Park 2" loading="lazy"></div>
+ <div class="enroll-copy">
+ <p class="label">RocketEdu · Ocean Park 2</p>
+ <h2>Đăng ký học tại RocketEdu</h2>
+ <p>Chọn chương trình và thời gian bạn muốn học. Trung tâm sẽ trao đổi với bạn để xác nhận lớp, lịch học và học phí.</p>
+ <button class="primary" data-enroll>Đăng ký học</button>
+ </div>
+</section>
+<dialog id="registration" aria-labelledby="reg-title">
+ <button class="close" aria-label="Đóng"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+ <div class="body">
+ <p class="label">RocketEdu · Ocean Park 2</p><h2 id="reg-title">Đăng ký học</h2>
+ <form id="signup" method="post" action="/api/register">
+  <p class="hint">RocketEdu sẽ liên hệ để xác nhận lịch học và học phí.</p>
+  <fieldset>
+   <label>Chương trình<select name="course" id="subject" required><option>Tiếng Anh &amp; IELTS</option><option>Lập trình</option><option>Trí tuệ nhân tạo</option><option>Robotics</option></select></label>
+   <label>Người học<select name="group" id="learner" required><option>Học sinh</option><option>Sinh viên</option><option>Người đi làm</option></select></label>
+   <label>Họ tên người đăng ký<input autocomplete="name" name="name" placeholder="Học viên hoặc phụ huynh" maxlength="90" minlength="2" required></label>
+   <label>Số điện thoại / Zalo<input type="tel" name="phone" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Số liên hệ tại Việt Nam" required></label>
+   <label id="childName">Tên học viên (nếu khác)<input name="student" maxlength="90" placeholder="Không bắt buộc"></label>
+   <label id="childAge">Độ tuổi học viên<select name="age" required><option value="">Chọn độ tuổi</option><option>4–6 tuổi</option><option>7–10 tuổi</option><option>11–14 tuổi</option><option>Từ 15 tuổi trở lên</option></select></label>
+   <label class="wide">Thời gian muốn học<select name="schedule" id="schedule" required><option>Linh hoạt theo lịch trung tâm</option><option>Trong tuần</option><option>Thứ 7</option><option>Chủ nhật</option></select></label>
+   <label class="wide">Ghi chú (không bắt buộc)<textarea name="notes" rows="2" maxlength="500" placeholder="Mục tiêu học tập, khung giờ phù hợp…"></textarea></label>
+   <label class="wide permission"><input type="checkbox" name="consent" required>Tôi đồng ý để RocketEdu sử dụng thông tin trên để liên hệ tư vấn và sắp xếp lịch học.</label>
+   <input tabindex="-1" aria-hidden="true" autocomplete="off" name="website" hidden>
+  </fieldset>
+  <p id="regError" role="alert"></p>
+  <button class="primary" type="submit">Gửi đăng ký</button>
+ </form>
+ <div id="receipt" hidden role="status" tabindex="-1"><p></p><button class="primary">Hoàn tất</button></div>
+ </div>
+</dialog>
+</main>
+<footer id="lien-he"><div class="wrap">
+ 
+ <div class="foot">
+ <div><a href="#trang-chu" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>
+ <div><h3>Địa chỉ trung tâm</h3><p>San Hô 24–67, Vinhomes Ocean Park 2<br>Văn Giang, Hưng Yên</p><a href="https://www.google.com/maps/search/?api=1&amp;query=San+H%C3%B4+24-67+Vinhomes+Ocean+Park+2+H%C6%B0ng+Y%C3%AAn" target="_blank" rel="noopener">Xem trên Google Maps</a></div>
+ <div><h3>Liên hệ</h3><p>Hotline <a href="tel:0975064766">0975 064 766</a><br>Tại cơ sở <a href="tel:0968284266">096 828 4266</a></p><a href="mailto:info@rocket.edu.vn">info@rocket.edu.vn</a> · <a href="https://www.facebook.com/RocketEDU.Vietnam" target="_blank" rel="noopener">Facebook</a></div>
+ </div>
+<p class="credits">Ảnh minh họa từ <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a> · <a href="https://commons.wikimedia.org/wiki/File:Ev3_And_Spike_Prime.jpg" target="_blank" rel="noopener">EV3 and SPIKE Prime</a> của First Lego League, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (chuyển sang WebP).</p>
+</div></footer>
+
+<dialog id="consult" aria-labelledby="consult-title">
+ <button class="close" aria-label="Đóng"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+ <div class="body">
+ <p class="label">RocketEdu · Ocean Park 2</p>
+ <h2 id="consult-title">Tư vấn khóa học</h2>
+ <p id="topic"></p>
+ <p>Hãy cho trung tâm biết mục tiêu, trình độ hiện tại và thời gian bạn có thể học để được tư vấn về lớp và học phí.</p>
+ <a class="primary" href="tel:0975064766"><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Gọi 0975 064 766</a>
+ <a class="secondary" target="_blank" rel="noopener" href="https://m.me/RocketEDU.Vietnam"><svg class="i" aria-hidden="true"><use href="#chat"/></svg>Nhắn qua Messenger</a>
+ <a id="mail" href="mailto:info@rocket.edu.vn">info@rocket.edu.vn</a></div>
+</dialog>
+</body></html>

@@ -1,0 +1,8 @@
+dist/
+site.tar.gz
+.openai/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+node_modules/
