@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Robotics | RocketEdu Ocean Park 2</title>
-<meta name="description" content="Tự tay lắp ráp, viết lệnh và quan sát cách robot phản ứng với môi trường xung quanh.">
+<title>Lập trình | RocketEdu Ocean Park 2</title>
+<meta name="description" content="Học cách chia một vấn đề thành các bước nhỏ, viết lệnh và kiểm tra kết quả với Scratch hoặc Python.">
 <meta name="theme-color" content="#0b1714">
 <link rel="icon" href="assets/mark.svg?v=4">
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -12,40 +12,49 @@
 <link rel="stylesheet" href="style.css?v=4">
 <script defer src="app.js?v=4"></script>
 </head>
-<body id="trang-chu" class="detail" data-id="3">
+<body id="trang-chu" class="detail" data-id="1">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0"><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2C10 21 3 14 2 6q0-3 3-3Z"/></symbol><symbol id="prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-6 2 2-6a9 9 0 1 1 17-4ZM8 11h.3M12 11h.3M16 11h.3"/></symbol></svg>
 <header><div class="wrap bar">
- <a href="index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="49" height="35">RocketEdu</a>
+ <a href="../index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="49" height="35">RocketEdu</a>
  <nav id="links" aria-label="Điều hướng">
- <a href="index.html">Trang chủ</a><a href="index.html#khoa-hoc" aria-current="location">Khóa học</a><a href="index.html#gioi-thieu">Về RocketEdu</a><a href="#hoi-dap">Hỏi đáp</a><a href="#lien-he">Liên hệ</a>
+ <a href="../index.html">Trang chủ</a><a href="../index.html#khoa-hoc" aria-current="location">Khóa học</a><a href="../index.html#gioi-thieu">Về RocketEdu</a><a href="#hoi-dap">Hỏi đáp</a><a href="#lien-he">Liên hệ</a>
  </nav>
  <button class="outline" data-contact><svg class="i" aria-hidden="true"><use href="#phone"/></svg>Nhận tư vấn</button>
  <button id="toggle" aria-controls="links" aria-label="Menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
 </div></header>
 <main>
  <section class="wrap course-intro">
-  <div><a class="back" href="index.html#khoa-hoc">Tất cả khóa học</a><h1>Robotics</h1><p>Tự tay lắp ráp, viết lệnh và quan sát cách robot phản ứng với môi trường xung quanh.</p>
+  <div><a class="back" href="../index.html#khoa-hoc">Tất cả khóa học</a><h1>Lập trình</h1><p>Học cách chia một vấn đề thành các bước nhỏ, viết lệnh và kiểm tra kết quả với Scratch hoặc Python.</p>
   <div class="intro-actions"><a class="primary" href="#noi-dung">Xem lộ trình</a><button data-enroll>Đăng ký học</button></div></div>
-  <div class="picture"><div class="pic robotics"></div></div>
+  <div class="picture"><div class="pic technology"></div></div>
  </section>
  <section class="training" id="noi-dung"><div class="wrap">
-  <p class="label">Chương trình Robotics</p><div class="course-head"><h2>Lộ trình gợi ý</h2>
-  </div>
+  <p class="label">Chương trình Lập trình</p><div class="course-head"><h2>Lộ trình gợi ý</h2>
+  <div class="paths" role="group" aria-label="Lộ trình theo người học"><button data-group="hoc-sinh" aria-pressed="true">Học sinh</button><button data-group="sinh-vien" aria-pressed="false">Sinh viên</button><button data-group="nguoi-di-lam" aria-pressed="false">Người đi làm</button></div></div>
   <div class="plan" data-plan="hoc-sinh" >
-  <div><h3>Robotics cho học sinh</h3><p>Kết hợp cơ khí, cảm biến và lập trình để điều khiển robot.</p><h4>Bài thực hành minh họa</h4><p>Thiết kế đường chạy và lập trình robot dừng trước vật cản ở khoảng cách đã chọn.</p></div>
-  <ol><li>Tìm hiểu cấu tạo bộ robot, bánh xe và động cơ.</li><li>Viết lệnh điều khiển hướng di chuyển, tốc độ và thời gian.</li><li>Đọc tín hiệu cảm biến, kiểm tra phản ứng và điều chỉnh chương trình.</li></ol></div>
+  <div><h3>Scratch và tư duy thuật toán</h3><p>Tạo trò chơi với Scratch, sau đó chuyển từ khối lệnh sang mã Python.</p><h4>Bài thực hành minh họa</h4><p>Lập trình trò chơi thu thập vật phẩm có bộ đếm thời gian và bảng điểm.</p></div>
+  <ol><li>Điều khiển nhân vật bằng sự kiện và tọa độ.</li><li>Dùng biến, vòng lặp và điều kiện để tính điểm.</li><li>Thử nhiều tình huống, tìm lỗi và sửa chương trình.</li></ol></div>
+<div class="plan" data-plan="sinh-vien" hidden>
+  <div><h3>Python cho dự án cá nhân</h3><p>Củng cố tư duy thuật toán, cấu trúc dữ liệu và thực hành xây dựng ứng dụng nhỏ.</p><h4>Bài thực hành minh họa</h4><p>Viết ứng dụng quản lý chi tiêu, lưu giao dịch và tổng hợp theo tháng.</p></div>
+  <ol><li>Tổ chức dữ liệu bằng danh sách và từ điển.</li><li>Tách chương trình thành hàm để tái sử dụng và kiểm thử.</li><li>Đọc, ghi tệp và xử lý dữ liệu nhập sai.</li></ol></div>
+<div class="plan" data-plan="nguoi-di-lam" hidden>
+  <div><h3>Python trong công việc</h3><p>Dùng Python để xử lý bảng dữ liệu và tự động hóa các tác vụ lặp lại.</p><h4>Bài thực hành minh họa</h4><p>Gộp các bảng bán hàng theo tuần thành một báo cáo tháng và đối chiếu số liệu gốc.</p></div>
+  <ol><li>Làm quen với biến, hàm và cách đọc lỗi.</li><li>Đọc dữ liệu CSV, chuẩn hóa định dạng và tìm dòng trùng lặp.</li><li>Gộp nhiều tệp, tính tổng theo nhóm và xuất báo cáo.</li></ol></div>
  </div></section>
- <section class="wrap insight"><figure><img loading="lazy" src="assets/classroom.jpg" alt="Phòng học tại cơ sở Ocean Park 2"><figcaption>Phòng học tại cơ sở Ocean Park 2</figcaption></figure>
- <div><h2>Khi một dòng lệnh làm bánh xe quay</h2><p>Một mô hình robot di chuyển được cần có khung, bánh xe, động cơ và bộ điều khiển. Học sinh có thể thử thay đổi tốc độ của từng bánh xe để tìm ra cách cho robot đi thẳng hoặc rẽ.</p><p>Khi gắn cảm biến khoảng cách, robot có thêm thông tin để quyết định lúc nào nên dừng. Học sinh dự đoán kết quả, thực hiện thử nghiệm và điều chỉnh từng thông số để tìm nguyên nhân khi robot phản ứng khác dự kiến.</p></div></section>
+ <section class="wrap insight"><figure><img loading="lazy" src="assets/room.webp" alt="Không gian học nhóm tại RocketEdu"><figcaption>Không gian học nhóm tại RocketEdu</figcaption></figure>
+ <div><h2>Bắt đầu từ một việc bạn muốn làm</h2><p>Nếu thích trò chơi, bạn có thể bắt đầu với một nhân vật trong Scratch. Nhân vật di chuyển khi nhấn phím, ghi điểm khi chạm vật phẩm và dừng khi hết giờ. Mỗi hành vi là một cơ hội để hiểu sự kiện, điều kiện và vòng lặp.</p><p>Nếu thường làm việc với bảng tính, hãy bắt đầu với một tệp dữ liệu mẫu. Bạn có thể dùng Python để tìm các dòng bị trùng, tính tổng và so sánh kết quả với cách làm thủ công trước khi áp dụng cho tệp lớn hơn.</p></div></section>
  <section class="wrap lab">
- <div><p class="label">Thực hành tương tác</p><h2>Robot dừng hay tiếp tục đi?</h2><p>Một robot mô phỏng được lập trình dừng khi khoảng cách đến vật cản nhỏ hơn 10 cm. Thay đổi giá trị cảm biến để kiểm tra quy tắc này.</p></div>
+ <div><p class="label">Thực hành tương tác</p><h2>Một vòng lặp chạy bao nhiêu lần?</h2><p>Trong Python, đoạn mã sau cộng từng số trong danh sách vào biến total. Kết quả được in ra là bao nhiêu?</p></div>
  <div class="demo">
- 
- <label>Khoảng cách <b id="value"></b><input type="range" min="1" max="30" step="1" value="14"></label>
+ <pre>total = 0
+for value in [4, 8, 3]:
+    total += value
+print(total)</pre>
+ <button aria-pressed="false" data-reply="3 là số lần vòng lặp chạy. Hãy cộng giá trị của cả ba phần tử.">3</button><button aria-pressed="false" data-reply="12 là kết quả sau hai lần lặp. Vẫn còn phần tử cuối cùng.">12</button><button aria-pressed="false" data-reply="Chính xác. Sau mỗi vòng lặp, total lần lượt là 4, 12 rồi 15.">15</button>
  <p id="result" aria-live="polite"></p>
  </div></section>
- <section id="hoi-dap" class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton">Tư vấn về Robotics</button></div>
- <div><details><summary>Chưa biết lập trình có thể bắt đầu ở đâu?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy bắt đầu từ một thao tác như bật động cơ, di chuyển hoặc dừng lại. Sau đó ghép các thao tác thành chuỗi lệnh rồi thêm điều kiện.</p></details><details><summary>Robotics và lập trình khác nhau thế nào?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Lập trình tập trung vào logic của phần mềm. Với Robotics, học sinh còn quan sát tác động của bánh xe, cảm biến và bề mặt di chuyển tới kết quả.</p></details><details><summary>Gia đình có cần mua bộ robot trước không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy trao đổi với trung tâm về bộ thiết bị dùng trong lớp, chi phí và yêu cầu thực hành ở nhà trước khi quyết định mua.</p></details></div></section>
+ <section id="hoi-dap" class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton">Tư vấn về Lập trình</button></div>
+ <div><details><summary>Có cần học Scratch trước khi học Python?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Bạn có thể bắt đầu trực tiếp với Python nếu đã quen thao tác trên máy tính. Scratch phù hợp với người thích nhìn trực tiếp chuyển động của nhân vật khi thay đổi lệnh.</p></details><details><summary>Nếu chưa có kinh nghiệm, tôi nên chọn dự án nào?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy chọn một việc có đầu vào và kết quả dễ kiểm tra, như tính tổng chi tiêu trong tuần hoặc đếm số lần một từ xuất hiện.</p></details><details><summary>Người đi làm có thể dùng dữ liệu công ty để thực hành không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Nên dùng dữ liệu giả lập hoặc bộ dữ liệu công khai. Giữ lại cấu trúc cột cần xử lý và loại bỏ thông tin riêng tư.</p></details></div></section>
  <section class="wrap enrollment" id="dang-ky">
  <div class="poster"><img src="assets/discover.webp" alt="Khám phá RocketEdu – Rocket English, Rocket Robotics và Rocket Lập trình tại Ocean Park 2" loading="lazy"></div>
  <div class="enroll-copy">
@@ -83,7 +92,7 @@
 <footer id="lien-he"><div class="wrap">
  
  <div class="foot">
- <div><a href="index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>
+ <div><a href="../index.html" class="brand" aria-label="RocketEdu – Trang chủ"><img src="assets/mark.svg?v=4" alt="" width="36" height="36">RocketEdu</a><p>Rocket Education<br>Vinhomes Ocean Park 2</p></div>
  <div><h3>Địa chỉ trung tâm</h3><p>San Hô 24–67, Vinhomes Ocean Park 2<br>Văn Giang, Hưng Yên</p><a href="https://www.google.com/maps/search/?api=1&amp;query=San+H%C3%B4+24-67+Vinhomes+Ocean+Park+2+H%C6%B0ng+Y%C3%AAn" target="_blank" rel="noopener">Xem trên Google Maps</a></div>
  <div><h3>Liên hệ</h3><p>Hotline <a href="tel:0975064766">0975 064 766</a><br>Tại cơ sở <a href="tel:0968284266">096 828 4266</a></p><a href="mailto:info@rocket.edu.vn">info@rocket.edu.vn</a> · <a href="https://www.facebook.com/RocketEDU.Vietnam" target="_blank" rel="noopener">Facebook</a></div>
  </div>

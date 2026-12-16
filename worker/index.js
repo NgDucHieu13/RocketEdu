@@ -51,11 +51,12 @@ export default {
   if(!['GET','HEAD'].includes(request.method))return new Response(null,{status:405});
   if(path==='/')path='/index.html';
   if(!path.includes('.'))path+='.html';
-  const file=files[path];
+  // Keep links from the earlier root-level layout working.
+  const file=files[path] ?? files['/public'+path];
   if(!file)return new Response('Không tìm thấy trang',{status:404});
   const [type,encoded]=file;
   const data=request.method==='HEAD'?null:Uint8Array.from(atob(encoded),char=>char.charCodeAt(0));
-  return new Response(data,{headers:{'Content-Type':type,'Cache-Control':path.startsWith('/assets/')?'public, max-age=86400':'no-cache','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'}});
+  return new Response(data,{headers:{'Content-Type':type,'Cache-Control':path.startsWith('/public/assets/') || path.startsWith('/assets/')?'public, max-age=86400':'no-cache','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'}});
  }
 };
 

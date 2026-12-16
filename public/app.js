@@ -24,7 +24,7 @@ window.addEventListener('scroll',syncHeader,{passive:true});
 window.addEventListener('resize',syncHeader);
 syncHeader();
 
-const pages=["tieng-anh-ielts","lap-trinh","tri-tue-nhan-tao","robotics"];
+const pages=["public/tieng-anh-ielts","public/lap-trinh","public/tri-tue-nhan-tao","public/robotics"];
 const groups=['all','hoc-sinh','sinh-vien','nguoi-di-lam'];
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 const detail=document.body.classList.contains('detail');

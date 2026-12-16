@@ -18,7 +18,7 @@ Mở [http://127.0.0.1:8276](http://127.0.0.1:8276). Sau khi sửa mã nguồn, 
 
 ## Cấu trúc
 
-- `index.html` là trang chủ ở thư mục gốc. Bốn trang khóa học, `style.css` và `app.js` nằm cùng cấp. Thư mục `assets/` chứa hình ảnh và phông chữ.
+- `index.html` là trang chủ ở thư mục gốc. Thư mục `public/` chứa bốn trang khóa học, `style.css`, `app.js` và `assets/`.
 - `worker/index.js` phục vụ trang và xử lý `POST /api/register`. Khi chỉnh sửa Google Form, kiểm tra lại mã trường, các lựa chọn và quy tắc nhận diện nguồn Website trong tab Leads.
 - `scripts/build.mjs` đóng gói trang cùng Worker vào `dist/server/index.js`.
 - `scripts/validate-artifact.mjs` kiểm tra cấu trúc bản dựng.
