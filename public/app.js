@@ -12,38 +12,52 @@ if (poster) {
 }
 
 const toggle = $('#toggle');
+const links = $('#links');
+const header = $('header');
+const desktopMenu = matchMedia('(min-width: 961px)');
 function menu(open) {
   toggle.setAttribute('aria-expanded', open);
-  $('#links').classList.toggle('visible',open);
-  $('header').classList.toggle('expanded',open);
-  toggle.querySelector('use').setAttribute('href',open?'#close':'#menu');
+  toggle.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+  links.classList.toggle('visible', open);
+  toggle.querySelector('use').setAttribute('href', open ? '#close' : '#menu');
 }
-toggle.onclick=()=>menu(toggle.getAttribute('aria-expanded')==='false');
-document.addEventListener('click',event=>{if (!toggle.contains(event.target)) menu(false)});
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape' && $('#links').classList.contains('visible')){menu(false);toggle.focus()}
+toggle.onclick = () => menu(toggle.getAttribute('aria-expanded') === 'false');
+links.addEventListener('click', event => {
+  if (event.target.closest('a')) menu(false);
 });
-const nav=all('nav a');
-const header=$('header');
-const surfaces=all('[data-surface]');
-function syncHeader(){
-  const center=header.offsetHeight/2;
-  const surface=surfaces.find(section=>{
-    const rect=section.getBoundingClientRect();
-    return rect.top<=center && rect.bottom>center;
+document.addEventListener('click', event => {
+  if (!links.contains(event.target) && !toggle.contains(event.target)) menu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && links.classList.contains('visible')) {
+    menu(false);
+    toggle.focus();
+  }
+});
+desktopMenu.addEventListener('change', event => {
+  if (event.matches) menu(false);
+});
+
+const nav = all('#links a');
+const defaultLink = links.querySelector('[aria-current]');
+const anchoredLinks = nav
+  .filter(link => link.getAttribute('href').startsWith('#'))
+  .map(link => [link, document.getElementById(link.hash.slice(1))])
+  .filter(([, section]) => section);
+function syncHeader() {
+  const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
+  const marker = header.getBoundingClientRect().bottom + 18;
+  const reached = anchoredLinks.findLast(([, section]) => section.getBoundingClientRect().top <= marker);
+  const current = atEnd ? nav.at(-1) : reached?.[0] || defaultLink;
+  nav.forEach(link => {
+    if (link === current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
   });
-  const tone=surface?.dataset.surface || 'light';
-  if(header.dataset.tone!==tone)header.dataset.tone=tone;
-  header.classList.toggle('scrolled', window.scrollY>45);
-  if(document.body.classList.contains('detail'))return;
-  const end=window.scrollY+innerHeight>=document.documentElement.scrollHeight-3;
-  const current=end?nav.at(-1):nav.filter(a=>$(a.hash).getBoundingClientRect().top<=100).at(-1);
-  nav.forEach(a=>a===current?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
 }
-window.addEventListener('scroll',syncHeader,{passive:true});
-window.addEventListener('resize',syncHeader);
-window.addEventListener('pageshow',syncHeader);
-if('ResizeObserver' in window)new ResizeObserver(syncHeader).observe(document.body);
+window.addEventListener('scroll', syncHeader, {passive:true});
+window.addEventListener('resize', syncHeader);
+window.addEventListener('pageshow', syncHeader);
+if ('ResizeObserver' in window) new ResizeObserver(syncHeader).observe(document.body);
 syncHeader();
 
 const pages=["public/tieng-anh-ielts","public/lap-trinh","public/tri-tue-nhan-tao","public/robotics"];
@@ -296,12 +310,13 @@ function drawCourses(index){
  catalog.forEach((item,id)=>{
   if(!item.paths[index])return;
   const article=document.createElement('article');
+  article.dataset.course=id;
   const href=pages[id]+'.html'+(index?'?nhom='+groups[index]:'');
   const [track,summary,skills,exercise]=item.paths[index];
   article.innerHTML=`
    <a href="${href}" class="picture" aria-label="Khám phá ${item.title}"><div class="pic ${item.image}"></div></a>
    <div class="syllabus">
-    <p class="label">0${id+1} &nbsp; / &nbsp; ${track||['Ngôn ngữ','Khoa học máy tính','AI ứng dụng','Robot cho học sinh'][id]}</p>
+    <p class="label">${track||['Ngôn ngữ','Khoa học máy tính','AI ứng dụng','Robot cho học sinh'][id]}</p>
     <h3>${item.title}</h3>
     <p>${summary}</p>
     <ul>${skills.map(skill=>'<li>'+skill+'</li>').join('')}</ul>
