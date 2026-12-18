@@ -89,7 +89,7 @@ header{
 .english{background-image:url(assets/english.webp)}
 .technology{background-image:url(assets/technology.webp)}
 .ai{background-image:url(assets/ai.webp)}
-.robotics{background-image:url(assets/robotics-demo.webp);background-position:66% 58%}
+.robotics{background-image:url(assets/robotics.webp)}
 h1{font-size:clamp(3.75rem,5.65vw,5.8rem);letter-spacing:-.061em;line-height:1.12;font-weight:650}
 .hero h1 span{color:var(--accent)}
 .banner .primary{margin-top:34px;background:#0c6045;background-image:none;color:white;box-shadow:0 5px 16px #09604727}
@@ -341,6 +341,10 @@ textarea{background:#f0f5f3;resize:vertical;font-size:.9rem}
 }
 .course-gallery{padding-top:clamp(36px,5vw,72px)}
 .course-gallery h2{margin-bottom:20px}
+.course-gallery .course-photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:600px){
+ .course-gallery .course-photos{grid-template-columns:minmax(0,1fr)}
+}
 .course-intro h1{font-size:clamp(2.85rem,4.7vw,5rem);margin:24px 0 18px}
 .course-intro p{font-size:1.15rem;line-height:1.65}
 .intro-actions{display:flex;align-items:center;gap:26px;margin-top:28px}
