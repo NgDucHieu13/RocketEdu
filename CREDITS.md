@@ -15,3 +15,5 @@ Robotics – EV3 and SPIKE Prime, First Lego League, Wikimedia Commons. Chuyển
 https://commons.wikimedia.org/wiki/File:Ev3_And_Spike_Prime.jpg
 
 https://creativecommons.org/licenses/by-sa/4.0/
+
+Ảnh tư liệu RocketEdu gồm lớp ngoại ngữ và buổi trải nghiệm Robotics.

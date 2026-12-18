@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/mark.svg?v=4">
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/inter-vi.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <script defer src="app.js?v=8"></script>
 </head>
 <body id="trang-chu" class="detail" data-id="3">
@@ -26,7 +26,7 @@
  <section class="wrap course-intro">
   <div><a class="back" href="../index.html#khoa-hoc">Tất cả khóa học</a><h1>Robotics</h1><p>Tự tay lắp ráp, viết lệnh và quan sát cách robot phản ứng với môi trường xung quanh.</p>
   <div class="intro-actions"><a class="primary" href="#noi-dung">Xem lộ trình</a><button data-enroll>Đăng ký học</button></div></div>
-  <div class="picture"><div class="pic robotics"></div></div>
+  <div class="picture course-photo"><img src="assets/robotics-demo-group.webp" width="1280" height="960" alt="Học viên quan sát bàn tay robot và thiết bị điều khiển đặt trên bàn" fetchpriority="high"></div>
  </section>
  <section data-surface="soft" class="training" id="noi-dung"><div class="wrap">
   <p class="label">Chương trình Robotics</p><div class="course-head"><h2>Lộ trình gợi ý</h2>
@@ -35,7 +35,7 @@
   <div><h3>Robotics cho học sinh</h3><p>Kết hợp cơ khí, cảm biến và lập trình để điều khiển robot.</p><h4>Bài thực hành minh họa</h4><p>Thiết kế đường chạy và lập trình robot dừng trước vật cản ở khoảng cách đã chọn.</p></div>
   <ol><li>Tìm hiểu cấu tạo bộ robot, bánh xe và động cơ.</li><li>Viết lệnh điều khiển hướng di chuyển, tốc độ và thời gian.</li><li>Đọc tín hiệu cảm biến, kiểm tra phản ứng và điều chỉnh chương trình.</li></ol></div>
  </div></section>
- <section class="wrap insight"><figure><img loading="lazy" src="assets/classroom.jpg" alt="Phòng học tại cơ sở Ocean Park 2"><figcaption>Phòng học tại cơ sở Ocean Park 2</figcaption></figure>
+ <section class="wrap insight"><figure><img loading="lazy" src="assets/robotics-demo-table.webp" width="1100" height="825" alt="Mô hình bàn tay robot màu trắng cùng dây kết nối và thiết bị điều khiển"><figcaption>Bàn thử nghiệm Robotics tại RocketEdu</figcaption></figure>
  <div><h2>Khi một dòng lệnh làm bánh xe quay</h2><p>Một mô hình robot di chuyển được cần có khung, bánh xe, động cơ và bộ điều khiển. Học sinh có thể thử thay đổi tốc độ của từng bánh xe để tìm ra cách cho robot đi thẳng hoặc rẽ.</p><p>Khi gắn cảm biến khoảng cách, robot có thêm thông tin để quyết định lúc nào nên dừng. Học sinh dự đoán kết quả, thực hiện thử nghiệm và điều chỉnh từng thông số để tìm nguyên nhân khi robot phản ứng khác dự kiến.</p></div></section>
  <section class="wrap lab" data-surface="dark">
  <div><p class="label">Thực hành tương tác</p><h2>Robot dừng hay tiếp tục đi?</h2><p>Một robot mô phỏng được lập trình dừng khi khoảng cách đến vật cản nhỏ hơn 10 cm. Thay đổi giá trị cảm biến để kiểm tra quy tắc này.</p></div>
@@ -44,6 +44,13 @@
  <label>Khoảng cách <b id="value"></b><input type="range" min="1" max="30" step="1" value="14"></label>
  <p id="result" aria-live="polite"></p>
  </div></section>
+ <section class="wrap course-gallery" aria-labelledby="robotics-photos">
+ <h2 id="robotics-photos">Mô hình Robotics tại RocketEdu</h2>
+ <div class="course-photos">
+  <figure><img src="assets/robotics-prototype-closeup.webp" width="1000" height="750" alt="Cận cảnh các khớp và dây nối trên mô hình bàn tay robot màu đen" loading="lazy"><figcaption>Các khớp trên bàn tay robot</figcaption></figure>
+  <figure><img src="assets/robotics-prototypes.webp" width="1000" height="750" alt="Hai mô hình bàn tay robot màu trắng và đen đặt trên bàn thử nghiệm" loading="lazy"><figcaption>Hai mô hình trong buổi trải nghiệm</figcaption></figure>
+ </div>
+ </section>
  <section id="hoi-dap" class="wrap faq"><div><h2>Câu hỏi thường gặp</h2><button data-contact class="textbutton">Tư vấn về Robotics</button></div>
  <div><details><summary>Chưa biết lập trình có thể bắt đầu ở đâu?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy bắt đầu từ một thao tác như bật động cơ, di chuyển hoặc dừng lại. Sau đó ghép các thao tác thành chuỗi lệnh rồi thêm điều kiện.</p></details><details><summary>Robotics và lập trình khác nhau thế nào?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Lập trình tập trung vào logic của phần mềm. Với Robotics, học sinh còn quan sát tác động của bánh xe, cảm biến và bề mặt di chuyển tới kết quả.</p></details><details><summary>Gia đình có cần mua bộ robot trước không?<svg class="i" aria-hidden="true"><use href="#plus"/></svg></summary><p>Hãy trao đổi với trung tâm về bộ thiết bị dùng trong lớp, chi phí và yêu cầu thực hành ở nhà trước khi quyết định mua.</p></details></div></section>
  <section data-surface="dark" class="wrap enrollment" id="dang-ky">
